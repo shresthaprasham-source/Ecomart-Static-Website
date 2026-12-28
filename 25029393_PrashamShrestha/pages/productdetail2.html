@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="product description page">
+  <meta name="description" content="This is our  second product description page of website name Ecomart">
+  <meta name="keywords" content="Ecomart,sustainable,reusable products,eco-friendly,bamboo items,greener,heathier lifestyle">
+  <meta name="authors" content="Prasham Shrestha, Soniya Adhikari, Samyog Jung Bhandari, Rasim Awal, Abhishek Dhakal">
+  <meta name="module"content="Introduction to Information System">
+  <meta name="module code"content="CC4058NI">
+  <meta name="Assignment" content="ecomart website">
+  <meta name="module-tutor"content="Pratik Panta">
+  <title>Product Detail | EcoMart</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    /* PRODUCT DETAILS */
+    .product-detail {
+  display: flex;
+  flex-wrap: wrap;   /* allow stacking on small screens */
+  gap: 50px;
+  padding: 60px;
+  max-width: 1100px;
+  margin: auto;
+  background-color: #f0f7f2;
+  border-radius: 12px;
+}
+
+.detail-image {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: flex-start; /* left */
+  align-items: flex-start;     /* top */
+}
+
+
+.detail-image img {
+  width: 100%;       /* scales with container */
+  max-width: 400px;  /* keeps your original size on desktop */
+  border-radius: 12px;
+}
+
+.detail-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.detail-info h1 {
+  font-size: 32px;
+  color: #2f7d32;
+  margin-bottom: 15px;
+}
+
+.detail-price {
+  font-size: 22px;
+  margin: 10px 0;
+  color: #2f7d32;
+}
+
+.detail-price span {
+  text-decoration: line-through;
+  color: gray;
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+.detail-desc {
+  margin: 20px 0;
+  line-height: 1.6;
+  color: #4a7350;
+}
+
+.detail-info ul {
+  margin-bottom: 20px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.detail-info ul li {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+/* Add to cart button */
+.detail-info .cart-btn {
+  padding: 12px 25px;
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.detail-info .cart-btn:hover {
+  background: #1b5e20;
+}
+
+.quantity-box {
+  margin: 20px 0;
+}
+
+.quantity-box label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.quantity-box input {
+  width: 80px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+/* TABLE of SPECIFICATIONS */
+    .spec-title {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.specs {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.specs td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.specs td:first-child {
+  font-weight: 600;
+  background: #f5f5f5;
+}
+.rating {
+  color: #fbbf24;
+  font-size: 14px;
+}
+.rating span {
+  color: #6b7280;
+}
+.back-btn {
+  background-color: #2e7d32;   
+  color: #ffffff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: #256628;
+  transform: translateY(-2px);
+}
+
+.back-btn:active {
+  transform: translateY(0);
+}
+
+.back-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.3);
+}
+  </style>
+</head>
+<body>
+<!-- HEADER -->
+  <section id="header">
+    <div class="logo">
+      <a href="#"><img src="../images/logooo.png" alt="Ecomart logo" style="width: auto;height: 80px;"></a>
+    </div>
+    <div>
+      <nav>
+        <ul id="navbar">
+          <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/product.html">Product</a></li>
+          <li> <a href="../pages/blog.html">Blog</a></li>
+          <li><a href="../pages/research.html">Research</a></li>
+          <li><a href="../pages/aboutus.html">Aboutus</a></li>
+          <li class="cart">
+           <label for="cart-toggle">
+              <img src="../icon/cart3.svg"alt="cart icon">
+              <span class="cart-count">0</span>
+            </label>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+  <!-- PRODUCT DETAILS -->
+<section class="product-detail">
+  <div class="detail-image">
+    <img src="../images/image15.jpg" alt="Bamboo Hair brushes">
+  </div>
+
+  <div class="detail-info">
+    <h1>Bamboo Hair brushes</h1>
+    <p class="detail-price">$40 <span>$65</span></p>
+    <div class="rating">
+  ★★★★☆ <span>(120)</span>
+</div>
+
+    <p class="detail-desc">
+     Sustainable beauty tools made from bamboo offer a plastic-free option for your makeup and haircare routines, ensuring both style and eco-conscious choices. Bamboo haircare products, such as brushes, combs, and hair accessories, provide a natural, eco-friendly alternative to conventional plastic options, helping you reduce your environmental footprint while still enjoying high-quality performance.
+By switching to bamboo haircare products, you’re making a conscious choice to reduce plastic waste. Bamboo is biodegradable and compostable, unlike plastic, which contributes to pollution and environmental degradation. Bamboo also grows rapidly, requires minimal water, and doesn't need pesticides, making it an incredibly sustainable resource.
+    </p>
+
+    <ul>
+      <li>✔ Made from 100% natural bamboo wood</li>
+  <li>✔ Plastic-free and eco-friendly</li>
+  <li>✔ Ergonomic design for comfortable brushing</li>
+  <li>✔ Gentle on hair and scalp</li>
+  <li>✔ Durable and reusable for long-term use</li>
+    </ul>
+<div class="quantity-box">
+  <label for="quantity">Quantity</label>
+  <input type="number" id="quantity" name="quantity" value="1" min="1">
+</div>
+    <button class="cart-btn">Add to Cart</button>
+    <button class="cart-btn">Buy Now</button>
+  <h3 class="spec-title">Product Specifications</h3>
+
+<table class="specs">
+  <tr>
+    <td>Material</td>
+    <td>Bamboo Wood + Natural Bristles</td>
+  </tr>
+  <td>Brush Type</td>
+    <td>Hair Brush / Scalp Massage Brush</td>
+  </tr>
+  <tr>
+    <td>Dimensions</td>
+    <td>22 cm x 5 cm x 3 cm (approx.)</td>
+  </tr>
+  <tr>
+    <td>Weight</td>
+    <td>80g</td>
+  </tr>
+  <tr>
+    <td>Usage</td>
+    <td>Daily hair brushing, detangling, scalp massage</td>
+  </tr>
+  <tr>
+    <td>Care Instructions</td>
+    <td>Wipe clean with a damp cloth, air dry</td>
+  </tr>
+</table>
+<br>
+<a href="../pages/product.html">
+<button class="back-btn" type="button">Back to Product Page</button>
+</a>
+
+</section>
+ <!-- Footer -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-contact">
+      <h4>Contact Us</h4> <!-- Contact info -->
+      <p> DurbarMarg,Kathmandu</p>
+      <p> support@ecomart.com</p>
+      <p> 010-520081 9769764532</p>
+    </div>
+     <!-- Footer Quick Links -->
+<div class="footer-links">
+  <h4>Quick Links</h4>
+  <ul>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="product.html">Product</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="aboutus.html">About Us</a></li>
+  </ul>
+</div>
+<!-- Newsletter Subscription -->
+    <div class="footer-newsletter">
+      <h4>Stay Updated</h4>
+      <p>Get eco-tips and exclusive deals.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your Email">
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Ecomart. All rights reserved. | Sustainable Living Starts Here.</p>
+  </div>
+</footer>
+<script src="../js/script.js"></script>
+</body>
+</html>

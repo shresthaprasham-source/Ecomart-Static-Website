@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"content="Portfolio page">
+  <meta name="description"content="This is  Portfolio page of Prasham">
+  <meta name="module"content="Introduction to Information System">
+  <meta name="module code"content="CC4058NI">
+  <meta name="Assignment"content="ecomart website">
+  <meta name="module-tutor"content="Pratik Panta">
+    <title>Portfolio</title>
+    <link rel="stylesheet"href="../css/style.css">
+    <style>
+/* PERSONAL PORTFOLIO */
+.personal-portfolio {
+  background: #f9fdf9; 
+  padding: 80px 10%;
+  text-align: center;
+}
+.personal-portfolio h2 {
+  font-size: 40px; 
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+.portfolio-subtitle {
+  font-size: 18px; 
+  color: #4caf50;
+  margin-bottom: 50px;
+}
+
+/* FLEX WRAPPER */
+.portfolio-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* LEFT SIDE IMAGE */
+.portfolio-left img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;/*makes circle*/
+  border: 4px solid #4caf50;
+  box-shadow: 0 8px 25px rgba(76, 175, 80, 0.15);
+}
+
+/* RIGHT SIDE DETAILS */
+.portfolio-right {
+  max-width: 600px;
+  text-align: left;
+}
+
+/* EACH SECTION ITEM */
+.portfolio-section-item {
+  margin-bottom: 30px;
+}
+
+.portfolio-section-item h3 {
+  font-size: 24px; 
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.portfolio-section-item p,
+.portfolio-section-item ul {
+  font-size: 16px; 
+  color: #555;
+  line-height: 26px; 
+}
+
+.portfolio-section-item ul {
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills span {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px; 
+  font-weight: 500;
+}
+
+/* SOCIAL LINKS */
+.social-links {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.social-links a img {
+  width: 32px;
+  height: 32px;
+  transition: transform 0.2s ease;
+}
+
+.social-links a img:hover {
+  transform: scale(1.2);
+}
+.back-btn {
+  background-color: #2e7d32;   
+  color: #ffffff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: #256628;
+  transform: translateY(-2px);
+}
+
+.back-btn:active {
+  transform: translateY(0);
+}
+
+.back-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.3);
+}
+   </style>
+</head>
+
+<body>
+  <section id="header">
+    <div class="logo">
+      <a href="#"><img src="../images/logooo.png" alt="Ecomart logo" style="width: auto;height: 80px;"></a>
+    </div>
+    <div>
+      <nav>
+        <ul id="navbar">
+          <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/product.html">Product</a></li>
+          <li> <a href="../pages/blog.html">Blog</a></li>
+          <li><a href="../pages/research.html">Research</a></li>
+          <li><a href="../pages/aboutus.html">Aboutus</a></li>
+          <li class="cart">
+           <label for="cart-toggle">
+              <img src="../icon/cart3.svg"alt="cart icon">
+              <span class="cart-count">0</span>
+            </label>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+    <!-- PERSONAL PORTFOLIO SECTION -->
+<section class="personal-portfolio">
+  <h2>My Portfolio</h2>
+  <p class="portfolio-subtitle">Learn more about me, my skills, and achievements</p>
+
+  <div class="portfolio-wrapper">
+    <!-- LEFT SIDE: IMAGE -->
+    <div class="portfolio-left">
+      <img src="../images/prasham.jpg" alt="Profile Image">
+    </div>
+
+    <!-- RIGHT SIDE: DETAILS -->
+    <div class="portfolio-right">
+      <!-- ABOUT ME -->
+      <div class="portfolio-section-item">
+        <h3>About Me</h3>
+        <p>Hello! I am Prasham Shrestha, I am currently pursuing a Bachelor’s degree in Networking and IT Security at Islington College, Kathmandu.I am  interested in understanding how networks operate, how security threats occur, and how systems can be protected . Alongside my coursework, I continuously practice various technical concepts through labs, projects, and self-learning to improve my knowledge and practical skills.I am building a strong foundation in Information System, Computer Networks, Cybersecurity Fundamentals and Programming</p>
+      </div>
+
+      <!-- EDUCATION -->
+<div class="portfolio-section-item">
+  <h3>Education & Qualifications</h3>
+
+  <ul class="education-list">
+    <li>
+      <strong>Higher Secondary Education (SEE)</strong> – GPA: 3.9/4.0
+      <br><em>Dhading Boarding Secondary School, Dhading Bensi,Dhading</em>
+    </li>
+    <li>
+      <strong>School Leaving Certificate (SLC)</strong> – GPA: 3.7/4.0
+      <br><em>Kathmandu Model College, Bagbazzar,Kathmandu</em>
+    </li>
+    <li>
+      <strong>Bachelor's in Cybersecurity</strong> – Currently
+      <br><em>Islington College, Kamalpokhari, Kathmandu</em>
+    </li>
+  </ul>
+</div>
+
+
+      <!-- SKILLS -->
+      <div class="portfolio-section-item">
+        <h3>Skills</h3>
+        <div class="skills">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>C programming</span>
+          <span>PHP</span>
+          <span>SQL</span>
+          <span>Java</span>
+        </div>
+      </div>
+
+      <!-- CERTIFICATIONS -->
+      <div class="portfolio-section-item">
+        <h3>Certifications</h3>
+        <ul>
+          <li>Linux Fundamentals-TryHackMe</li>
+          <li>Cyber Security Fundamentals-TryHackMe</li>
+          <li>Pre Security Completion Certificate-TryHackMe</li>
+        </ul>
+      </div>
+
+      <!-- SOCIAL LINKS -->
+      <div class="portfolio-section-item">
+        <h3>Connect With Me</h3>
+        <div class="social-links">
+          <a href="https://www.instagram.com/xtha_psm/?hl=en" target="_blank"><img src="../images/instagram.png" alt="Instagram"></a>
+          <a href="https://www.linkedin.com/in/prasham-shrestha-2939b436a/" target="_blank"><img src="../images/in.png" alt="LinkedIn"></a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shresthaprasham@gmail.com"target="_blank"><img src="../images/gmail.png" alt="Gmail"></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="../pages/aboutus.html">
+ <button class="back-btn" type="button">Back to Page</button>
+</a>
+</section>
+</sectio>
+<!-- Footer Section -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-contact">
+      <h4>Contact Us</h4> <!-- Contact info -->
+      <p> DurbarMarg,Kathmandu</p>
+      <p> support@ecomart.com</p>
+      <p> 010-520081 9769764532</p>
+    </div>
+    <!-- Footer Quick Links -->
+<div class="footer-links">
+  <h4>Quick Links</h4>
+  <ul>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../pages/product.html">Product</a></li>
+    <li><a href="../pages/blog.html">Blog</a></li>
+    <li><a href="../pages/research.html">Research</a></li>
+    <li><a href="../pages/aboutus.html">About Us</a></li>
+  </ul>
+</div>
+
+<!-- Newsletter Subscription -->
+    <div class="footer-newsletter">
+      <h4>Stay Updated</h4>
+      <p>Get eco-tips and exclusive deals.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your Email">
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Ecomart. All rights reserved. | Sustainable Living Starts Here.</p>
+  </div>
+</footer>
+</body>
+</html>

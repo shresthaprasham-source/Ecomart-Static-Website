@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"content="productpage">
+  <meta name="description"content="This is our product page of website name Ecomart">
+  <meta name="keywords"content="Ecomart,sustainable,reusable products,eco-friendly,bamboo items,greener,heathier lifestyle">
+  <meta name="authors"content="Prasham Shrestha,Soniya Adhikari,Samyog Jung Bhandari,Rasim Awal, Abhishek Dhakal">
+  <meta name="module"content="Introduction to Information System">
+  <meta name="module code"content="CC4058NI">
+  <meta name="Assignment"content="ecomart website">
+  <meta name="module-tutor"content="Pratik Panta">
+  <title>Ecomart website</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+      /* PRODUCT DESCRIPTION */
+.product-description
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 60px;
+  background-color: #f0f7f2;
+  flex-wrap:wrap;
+gap:40px;
+
+}
+  .product-description-text {
+  flex: 1;
+  min-width: 300px; /* text area won’t shrink too much */
+  margin-right: 40px;
+}
+.productdescription-image
+{
+  flex:1;
+  min-width: 300px;
+  max-width: 500px;
+  
+}
+.productdescription-image img{
+  max-width: 100%; /* scales image to container */
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+.product-link {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block; /* required for block-level content */
+}
+.categories
+{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}
+.shop input {
+  display: none;
+  
+}
+
+.categories label {
+  padding: 10px 20px;
+  margin: 8px;
+  border: 1px solid #2f7d32;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #2f7d32;
+}
+
+.categories input:checked + label {
+  background-color: #2f7d32;
+  color: white;
+}
+.categories label:hover {
+  background-color: #a8e6a1;
+}
+
+/* FILTER LOGIC */
+#bamboo:checked ~ .products .product-card:not(.bamboo),
+#daily:checked ~ .products .product-card:not(.daily),
+#organic:checked ~ .products .product-card:not(.organic) {
+  display: none;
+}
+
+#all:checked ~ .products .product-card {
+  display: flex; /* show all */
+}
+/* OFFER BANNER SECTION */
+#offer-banner {
+    background: linear-gradient(135deg, #a8e6cf, #dcedc1); 
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 12px;
+    margin: 40px auto;
+    max-width: 900px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    font-family: 'Arial', sans-serif;
+}
+
+/* CONTENT INSIDE BANNER */
+
+#offer-banner .offer-content p {
+    font-size: 19px;
+    color: #1b5e20;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+#offer-banner .offer-content p span {
+    font-weight: bold;
+    color: #ff6f00; /* highlight discount */
+}
+
+/* BUTTON STYLING */
+#offer-banner .offer-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #2e7d32; 
+    color: #fff;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+#offer-banner .offer-btn:hover {
+    background-color: #1b5e20;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+#countdown {
+  font-size: 26px;
+  font-weight: bold;
+  color: #1b5e20;
+  margin-bottom: 25px;
+}
+
+#countdown span {
+  background: #ffffff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  margin: 0 4px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <section id="header">
+    <div class="logo">
+      <a href="#"><img src="../images/logooo.png" alt="Ecomart logo" style="width: auto;height: 80px;"></a>
+    </div>
+    <div>
+      <nav>
+        <ul id="navbar">
+          <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/product.html">Product</a></li>
+          <li> <a href="../pages/blog.html">Blog</a></li>
+          <li><a href="../pages/research.html">Research</a></li>
+          <li><a href="../pages/aboutus.html">About US</a></li>
+          <li class="cart">
+           <label for="cart-toggle">
+              <img src="../icon/cart3.svg"alt="cart icon">
+              <span class="cart-count">0</span>
+            </label>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+  
+  <!-- PRODUCT DESCRIPTION -->
+  <section class="product-description">
+    <div class="product-description-text">
+      <h1 style="font-size:40px; color:#2a5d34; margin-bottom:15px;">
+  Sustainable Products for a Healthier Life
+</h1>
+
+      <p style="font-size:20px; color:#4a7350;">
+  Discover eco-friendly items that care for the planet and your lifestyle
+</p>
+
+    </div>
+    <div class="productdescription-image">
+      <img src="../images/productdescription.png" alt="Product description">
+    </div>
+  </section>
+   <!-- Limited Banner -->
+    <section id="offer-banner">
+    <div class="offer-content">
+        <h2 style=" font-size: 40px; color: #2e7d32; margin-bottom: 15px;">🌿 Limited Time Offer</h2>
+        <p>
+            Get <span>20% OFF</span> on all Eco-Friendly Essentials  
+            <br>
+            Shop sustainable. Save more. Protect the planet.
+        </p>
+        <div id="countdown">
+  <span id="days">00</span>d :
+  <span id="hours">00</span>h :
+  <span id="minutes">00</span>m :
+  <span id="seconds">00</span>s :
+</div>
+  <a href="product.html" class="offer-btn">Shop Now</a>
+    </div>
+</section>
+
+  <!-- SHOP SECTION -->
+  <div class="shop">
+    
+    <!-- RADIO BUTTONS -->
+    <input type="radio" name="filter" id="all" checked>
+    <input type="radio" name="filter" id="bamboo">
+    <input type="radio" name="filter" id="daily">
+    <input type="radio" name="filter" id="organic">
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+      <label for="all">All</label>
+      <label for="bamboo">Bamboo utensils</label>
+      <label for="daily">Daily items</label>
+      <label for="organic">Organic</label>
+    </section>
+   
+
+    <!-- PRODUCTS -->
+    <section class="products">
+      <div class="product-grid">
+<a href="productdetail.html" class="product-link">
+        <div class="product-card bamboo">
+          <img src="../images/image5.jpg" alt="Wooden Cutlery Set">
+          <h3>Wooden Cutlery Set</h3>
+        </a>
+        
+          <div class="price">
+            <span class="orginal">$60</span>
+            <span class="discount">$30</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      
+        <div class="product-card bamboo">
+          <img src="../images/image6.jpg" alt="Bamboo plates">
+          <h3>Bamboo plates</h3>
+          <div class="price">
+            <span class="orginal">$70</span>
+            <span class="discount">$50</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card bamboo">
+          <img src="../images/image8.jpg" alt="Bamboo bowls">
+          <h3>Bamboo bowls</h3>
+          <div class="price">
+            <span class="orginal">$50</span>
+            <span class="discount">$40</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card bamboo">
+          <img src="../images/image9.jpg" alt="Bamboo pot lid organizer">
+          <h3>Bamboo pot lid organizer</h3>
+          <div class="price">
+            <span class="orginal">$100</span>
+            <span class="discount">$80</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card bamboo">
+          <img src="../images/image10.jpg" alt="Wooden Spatula">
+          <h3>Wooden Spatula</h3>
+          <div class="price">
+            <span class="orginal">$50</span>
+            <span class="discount">$20</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card bamboo">
+          <img src="../images/image12.jpg" alt="Bamboo Cutting Boards">
+          <h3>Bamboo Cutting Boards</h3>
+          <div class="price">
+            <span class="orginal">$75</span>
+            <span class="discount">$40</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card bamboo">
+          <img src="../images/image14.jpg" alt="Bamboo Trays">
+          <h3>Bamboo Trays</h3>
+          <div class="price">
+            <span class="orginal">$55</span>
+            <span class="discount">$35</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card bamboo">
+          <img src="../images/image17.jpg" alt="Bamboo Knife Block">
+          <h3>Bamboo Knife Block</h3>
+          <div class="price">
+            <span class="orginal">$150</span>
+            <span class="discount">$110</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card bamboo">
+          <img src="../images/image18.jpg" alt="Bamboo Kids Platter">
+          <h3>Bamboo Kids Platter</h3>
+          <div class="price">
+            <span class="orginal">$80</span>
+            <span class="discount">$60</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card bamboo">
+          <img src="../images/image20.jpg" alt="Bamboo Coasters">
+          <h3>Bamboo Coasters</h3>
+          <div class="price">
+            <span class="orginal">$40</span>
+            <span class="discount">$20</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card bamboo">
+          <img src="../images/image21.jpg" alt="Bamboo Utensils Box">
+          <h3>Bamboo Utensils Box</h3>
+          <div class="price">
+            <span class="orginal">$200</span>
+            <span class="discount">$180</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card bamboo">
+          <img src="../images/image22.jpg" alt="Bamboo Chopstick">
+          <h3>Bamboo Chopstick</h3>
+          <div class="price">
+            <span class="orginal">$20</span>
+            <span class="discount">$10</span>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      <div class="product-card daily">
+        <img src="../images/image2.jpg" alt="Organic bag">
+        <h3>Organic Tote Bag</h3>
+        <div class="price">
+          <span class="orginal">$25</span>
+          <span class="discount">$15</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+       <div class="product-card daily">
+        <img src="../images/image3.jpg" alt="Bamboo Toothbrush">
+        <h3> Bamboo Toothbrushes</h3>
+        <div class="price">
+          <span class="orginal">$15</span>
+          <span class="discount">$10</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+       <div class="product-card organic">
+        <img src="../images/image4.jpg" alt="Organic Soap">
+        <h3> Organic Soap</h3>
+        <div class="price">
+          <span class="orginal">$30</span>
+          <span class="discount">$20</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+       <div class="product-card daily">
+        <img src="../images/image11.jpg" alt="Wooden comb">
+        <h3> Wooden Comb</h3>
+        <div class="price">
+          <span class="orginal">$45</span>
+          <span class="discount">$25</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+       <div class="product-card daily">
+        <img src="../images/image7.jpg" alt="Bamboo bottle">
+        <h3> Bamboo bottle</h3>
+        <div class="price">
+          <span class="orginal">$35</span>
+          <span class="discount">$20</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+       <div class="product-card daily">
+        <img src="../images/image13.jpg" alt="Bamboo mug">
+        <h3> Bamboo mug</h3>
+        <div class="price">
+          <span class="orginal">$55</span>
+          <span class="discount">$30</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <a href="productdetail2.html" class="product-link">
+       <div class="product-card daily">
+        <img src="../images/image15.jpg" alt="Bamboo brush">
+        <h3> Bamboo brush</h3>
+       </a>
+        <div class="price">
+          <span class="orginal">$65</span>
+          <span class="discount">$40</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card daily">
+        <img src="../images/image16.jpg" alt="Bamboo Clothes Hangers">
+        <h3> Bamboo Clothes Hangers</h3>
+        <div class="price">
+          <span class="orginal">$70</span>
+          <span class="discount">$50</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card daily">
+        <img src="../images/image19.jpg" alt="Bamboo Desk Box">
+        <h3> Bamboo Desk Box</h3>
+        <div class="price">
+          <span class="orginal">$250</span>
+          <span class="discount">$220</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card organic">
+        <img src="../images/image23.jpg" alt="Organic Shampoo">
+        <h3> Organic Shampoo</h3>
+        <div class="price">
+          <span class="orginal">$60</span>
+          <span class="discount">$40</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card organic">
+        <img src="../images/image24.jpg" alt="Organic Papaya Capsules">
+        <h3> Organic Papaya Capsules</h3>
+        <div class="price">
+          <span class="orginal">$100</span>
+          <span class="discount">$80</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <a href="productdetail3.html" class="product-link">
+      <div class="product-card organic">
+        <img src="../images/image25.jpg" alt="Organic Toothpaste">
+        <h3> Organic Toothpaste</h3>
+      </a>
+        <div class="price">
+          <span class="orginal">$45</span>
+          <span class="discount">$25</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card organic">
+        <img src="../images/image26.jpg" alt="Organic LipBalm">
+        <h3> Organic Lip LipBalm</h3>
+        <div class="price">
+          <span class="orginal">$25</span>
+          <span class="discount">$15</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card organic">
+        <img src="../images/image27.jpg" alt="Organic Body Wash">
+        <h3> Organic Body Wash</h3>
+        <div class="price">
+          <span class="orginal">$65</span>
+          <span class="discount">$45</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card organic">
+        <img src="../images/image28.jpg" alt="Organic Face Cleanser">
+        <h3> Organic Face Cleanser</h3>
+        <div class="price">
+          <span class="orginal">$55</span>
+          <span class="discount">$30</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card organic">
+        <img src="../images/image29.jpg" alt="Organic Candle">
+        <h3> Organic Candle</h3>
+        <div class="price">
+          <span class="orginal">$55</span>
+          <span class="discount">$30</span>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      </div>
+    </section>
+  </div>
+  <!-- Footer Section -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-contact">
+      <h4>Contact Us</h4> <!-- Contact info -->
+      <p> DurbarMarg,Kathmandu</p>
+      <p> support@ecomart.com</p>
+      <p> 010-520081 9769764532</p>
+    </div>
+     <!-- Footer Quick Links -->
+<div class="footer-links">
+  <h4>Quick Links</h4>
+  <ul>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="product.html">Product</a></li>
+    <li><a href="blog.html">Blog</a></li><ul>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="aboutus.html">About Us</a></li>
+  </ul>
+</div>
+<!-- Newsletter Subscription -->
+    <div class="footer-newsletter">
+      <h4>Stay Updated</h4>
+      <p>Get eco-tips and exclusive deals.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your Email">
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Ecomart. All rights reserved. | Sustainable Living Starts Here.</p>
+  </div>
+</footer>
+<script>
+  const offerEndDate = new Date("Jan 31, 2026 13:59:00").getTime();//Set the date and time when the offer will end
+
+  function startCountdown() {
+    const now = new Date().getTime(); // Get current date and time in milliseconds
+    const distance = offerEndDate - now;  // Calculate remaining time
+
+    if (distance < 0) {
+      document.getElementById("countdown").innerHTML = "Offer Expired";
+      return;
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));// Convert milliseconds into days
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+// Display the calculated time on the webpage
+    document.getElementById("days").innerText = days;
+    document.getElementById("hours").innerText = hours;
+    document.getElementById("minutes").innerText = minutes;
+    document.getElementById("seconds").innerText = seconds;
+  }
+
+  setInterval(startCountdown, 1000); // Call the function every 1 second (1000 milliseconds)
+  
+</script>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

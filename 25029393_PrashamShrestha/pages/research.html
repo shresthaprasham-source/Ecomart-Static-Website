@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"content="research page">
+  <meta name="description"content="This is our research page of website name Ecomart">
+  <meta name="keywords"content="Ecomart,sustainable,reusable products,eco-friendly,bamboo items,greener,heathier lifestyle">
+  <meta name="authors"content="Prasham Shrestha, Soniya Adhikari, Samyogjung Bhandari, Rasim Awal, Abhishek Dhakal">
+  <meta name="module"content="Introduction to Information System">
+  <meta name="module code"content="CC4058NI">
+  <meta name="Assignment"content="ecomart website">
+  <meta name="module-tutor"content="Pratik Panta">
+    <title> Ecomart Website</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* RESEARCH SECTION */
+.research {
+  padding: 60px 8%;
+  background-color: #f4fbf4;
+}
+
+/* CARD */
+.research-card {
+  background: #ffffff;
+  padding: 30px;
+  margin-bottom: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.research-grid {
+  display: flex;
+  flex-wrap: wrap;      /* Allows items to wrap to next row */
+  gap: 25px;            /* Space between items */
+}
+
+.research-grid > * {
+  width: calc(50% - 12.5px); /* Two columns with gap adjustment */
+}
+
+
+/* IMAGE BOX */
+.img-box {
+  text-align: center;
+  padding: 10px;
+}
+
+.img-box img {
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  border-radius: 10px;
+  border: 2px solid #c8e6c9;
+}
+
+.img-label {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* TEXT BOX */
+.text-box {
+  padding: 20px;
+  border-radius: 10px;
+  background: #e8f5e9;
+}
+
+.text-box h4 {
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+
+.text-box ul {
+  padding-left: 18px;
+}
+
+.text-box li {
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.img-title {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2e7d32;
+  text-align: center;
+}
+.section-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1b5e20;
+  margin-bottom: 25px;
+  border-left: 6px solid #4caf50;
+  padding-left: 12px;
+}
+
+    </style>
+</head>
+<body>
+     <!-- HEADER -->
+  <section id="header">
+    <div class="logo">
+      <a href="#"><img src="../images/logooo.png" alt="Ecomart logo" style="width: auto;height: 80px;"></a>
+    </div>
+    <div>
+      <nav>
+        <ul id="navbar">
+          <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/product.html">Product</a></li>
+          <li> <a href="../pages/blog.html">Blog</a></li>
+          <li><a href="../pages/research.html">Research</a></li>
+          <li><a href="../pages/aboutus.html">About US</a></li>
+          <li class="cart">
+           <label for="cart-toggle">
+              <img src="../icon/cart3.svg"alt="cart icon">
+              <span class="cart-count">0</span>
+            </label>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+    <section class="research">
+  <h2 class="research-title" style="text-align:center; font-size:32px; color:#2e7d32; margin-bottom:10px;">Research & Comparison</h2>
+  <p class="research-subtitle" style="text-align:center; color:#555; margin-bottom:50px;">Comparison between EcoMart and reference websites</p>
+
+  <!-- ===== RESEARCH ITEM 1 ===== -->
+  <div class="research-card">
+    <h3 class="section-title"> Customer Review Section</h3>
+    <div class="research-grid">
+
+      <div class="img-box">
+  <h4 class="img-title">EcoMart Website</h4>
+  <a href="../index.html" target="_blank">
+  <img src="../images/research1.png" alt="EcoMart Website Customer Review Section">
+</a>
+</div>
+
+<div class="img-box">
+  <h4 class="img-title">Reference Website</h4>
+  <a href="https://www.ecomartstore.net/" target="_blank">
+  <img src="../images/research2.png" alt="Reference Website Customer Review Section">
+</a>
+</div>
+<div class="text-box">
+   <h4>Similarities</h4>
+        <ul>
+          <li>Both sections display customer reviews/testimonials.</li>
+          <li>Both use card-based layouts to separate individual reviews.</li>
+          <li>White/light backgrounds are used to keep the content minimal and clear.</li>
+          <li>Text is center-aligned for headings and testimonials.</li>
+          <li>Flexbox  layout is used to align testimonial cards horizontally.</li>
+          <li>Both designs use a card-based layout created using div containers.</li>
+        </ul>
+      </div>
+
+      <div class="text-box">
+        <h4>Differences</h4>
+        <ul>
+          <li>Our Website uses a green eco-theme with green text colors, while the reference website uses black, grey, and yellow (stars).</li>
+          <li>The reference website uses star icons styled with CSS for ratings, while our design does not use icons.</li>
+          <li>Our cards are larger with more padding, while the reference cards are compact and narrow</li>
+          <li>Our testimonials are placed inside large rounded cards, while the reference website uses compact review columns.</li>
+          <li>Our testimonial cards use soft box-shadows, while the reference uses minimal or no shadow.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+ <!-- ===== RESEARCH ITEM 2 ===== -->
+  <div class="research-card">
+    <h3 class="section-title"> Feedback Form Section</h3>
+    <div class="research-grid">
+
+      <div class="img-box">
+  <h4 class="img-title">EcoMart Website</h4>
+  <a href="../pages/aboutus.html" target="_blank">
+  <img src="../images/research3.jpeg" alt="EcoMart Website Feedback Form Section">
+  </a>
+</div>
+
+<div class="img-box">
+  <h4 class="img-title">Reference Website</h4>
+  <a href="https://lochtree.com/pages/about-us" target="_blank"></a>
+  <img src="../images/research4.png" alt="Reference Website Feedback Form Section ">
+  </a>
+   </div>
+
+      <div class="text-box">
+        <h4>Similarities</h4>
+        <ul>
+          <li>Both are functional web forms intended for data entry with clear input fields and a final action button.</li>
+          <li>Both utilize a two-column layout for the name fields (First Name and Last Name side-by-side) to save vertical space.</li>
+          <li>Both use rounded corners (border-radius) for the input boxes and buttons, giving them a modern, user-friendly appearance.</li>
+          <li>Both use text-align: center for the primary headings and sub-headings to create a balanced, symmetrical look.</li>
+          <li>Both forms likely utilize display: flex to manage the two-column layout</li>
+        </ul>
+      </div>
+
+      <div class="text-box">
+        <h4>Differences</h4>
+        <ul>
+          <li> Our website has used radio buttons foe separating gender but there is no usage of radio buttons.</li>
+          <li>Our website has included phone number and message in our feedback form but in reference website there is none.</li>
+          <li>There is usage of light mint color in our feedback form but there is usage of light gray in reference form.</li>
+          <li>There is usage of placeholder in our feedbackfrom but there is no use of placeholder in reference form.</li>
+          <li>The "Submit" button is large and placed at the bottom left in our website form but The "Sign Up" button is placed inline with the email field in reference form.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== RESEARCH ITEM 3 ===== -->
+  <div class="research-card">
+    <h3 class="section-title"> Product Image Section</h3>
+    <div class="research-grid">
+
+      <div class="img-box">
+  <h4 class="img-title">EcoMart Website</h4>
+  <a href="../pages/product.html" target="_blank">
+  <img src="../images/research5.png" alt="EcoMart Website Product Image Section">
+  </a>
+</div>
+
+<div class="img-box">
+  <h4 class="img-title">Reference Website</h4>
+  <a href="https://pureecoliving.store/collections/all" target="_blank">
+  <img src="../images/research6.png" alt="Reference Website Product Image  Section ">
+  </a>
+</div>
+
+
+      <div class="text-box">
+        <h4>Similarities</h4>
+        <ul>
+          <li>Both interfaces use a flexbox  container to display three product cards in a single horizontal row with equal spacing between them.</li>
+          <li>Each card follows a standard vertical stack: an image at the top, followed by the product title, the price, and  button at the bottom.</li>
+          <li> Both designs utilize border-radius on the main card containers to create rounded corners and apply a light border or box-shadow to separate the cards from the background.</li>
+          <li>Every design utilizes padding and margin to prevent text from touching the edges, making the content easier to read.</li>
+         
+      </div>
+
+      <div class="text-box">
+        <h4>Differences</h4>
+        <ul>
+          <li> The first box uses a natural green palette for text and buttons to match the eco-friendly products, whereas the second box uses neutral black and white for a sleek, modern look.</li>
+          <li>The first box shows a discounted price with a strikethrough on the original cost, while the second box simply lists a single flat price.</li>
+          <li>The buttons in the first box are rectangular with slightly rounded corners, but the buttons in the second box are fully rounded "pill" shapes.</li>
+          <li>The first box uses the longer phrase "Add to Cart", while the second box uses a more direct "Buy now" command.</li>
+      
+        </ul>
+      </div>
+
+    </div>
+  </div>
+<!-- ===== RESEARCH ITEM 4 ===== -->
+  <div class="research-card">
+    <h3 class="section-title"> Footer Section</h3>
+    <div class="research-grid">
+
+      <div class="img-box">
+  <h4 class="img-title">EcoMart Website</h4>
+  <a href="../index.html" target="_blank">
+  <img src="../images/research7.jpeg" alt="EcoMart Website Footer Section">
+  </a>
+</div>
+
+<div class="img-box">
+  <h4 class="img-title">Reference Website</h4>
+  <a href="https://lochtree.com/collections/all-products" target="_blank">
+  <img src="../images/research8.png" alt="Reference Website Footer Section ">
+  </a>
+</div>
+
+      <div class="text-box">
+        <h4>Similarities</h4>
+        <ul>
+          <li>Both footers use a multi-column layout likely powered by display: flex to organize links and contact information into vertical sections.</li>
+          <li>Each footer includes an email subscription component with a text input and a button call-to-action.</li>
+          <li>Both use bolded text (font-weight: bold) or larger font-size for column headers to distinguish them from the list items below.</li>
+          <li>Both footer section have quick links, contactus, and newsletter-form.</li>
+      </div>
+
+      <div class="text-box">
+        <h4>Differences</h4>
+        <ul>
+          <li> Our website uses a vibrant forest green background but reference website uses a dark teal/navy background in a footer.</li>
+          <li>The email input and "Join" button are aligned horizontally in a single row in our website footer but The email input and "Sign Up" button are stacked vertically in reference website.</li>
+          <li>Includes a dedicated section at the bottom for copyright (2026 Ecomart) and a brand slogan, separated by a thin horizontal line in our website but includes a dedicated section at the bottom for copyright (2026 Ecomart) and a brand slogan, separated by a thin horizontal line in reference website.</li>
+          <li>Features three main columns: "Contact Us," "Quick Links," and "Stay Updated"in first footer section but Features four main columns: "Quick Links," "Customer Care," "Community," and "Contact" in second footer section.</li>
+      
+        </ul>
+      </div>
+
+    </div>
+  </div>
+  <!-- ===== RESEARCH ITEM 5 ===== -->
+  <div class="research-card">
+    <h3 class="section-title"> Blog Section</h3>
+    <div class="research-grid">
+
+      <div class="img-box">
+  <h4 class="img-title">EcoMart Website</h4>
+  <a href="../index.html" target="_blank">
+  <img src="../images/research9.png" alt="EcoMart Website Blog Section">
+  </a>
+</div>
+
+<div class="img-box">
+  <h4 class="img-title">Reference Website</h4>
+  <a href="https://lochtree.com/blogs/blog" target="_blank">
+  <img src="../images/research10.png" alt="Reference Website Blog Section ">
+  </a>
+</div>
+
+      <div class="text-box">
+        <h4>Similarities</h4>
+        <ul>
+          <li>Both the  utilize a "card" container to group related headings, body text, and buttons together.</li>
+          <li>Both designs use a column layout to display two separate articles side-by-side.</li>
+          <li> Each article is contained within a white card that separates it from the main page background.</li>
+          <li>Both utilize internal padding within the cards so the text doesn't touch the borders of the container.</li>
+         <li>Both include a "Read More" button at the bottom of the content to encourage users to click through to the full piece.</li>
+      </div>
+
+      <div class="text-box">
+        <h4>Differences</h4>
+        <ul>
+          <li> The first box doesnt show any date or read-time metadata but second box has displayed date and read-time.</li>
+          <li>The first box features dark forest green buttons with sharper corners and "Read More" in white text while the second box Features light mint green buttons with rounded corners and "Read more" in black text.</li>
+          <li>The first box Uses defined light gray borders with a border-radius for rounded corners but the second box Uses a very faint or no visible border with light shadowing.</li>
+          <li>The first box have no header images, while the second box has header images.</li>
+      
+        </ul>
+      </div>
+    </div>
+  </div>
+  <!-- ===== RESEARCH ITEM 6 ===== -->
+  <div class="research-card">
+    <h3 class="section-title"> Navigation Bar</h3>
+    <div class="research-grid">
+
+      <div class="img-box">
+  <h4 class="img-title">EcoMart Website</h4>
+  <a href="../index.html" target="_blank">
+  <img src="../images/research11.jpeg" alt="EcoMart Website Navigation BarSection">
+  </a>
+</div>
+
+<div class="img-box">
+  <h4 class="img-title">Reference Website</h4>
+  <a href="https://ecomarti.com/" target="_blank">
+  <img src="../images/research12.png" alt="Reference Website Navigation Bar Section ">
+  </a>
+</div>
+
+
+      <div class="text-box">
+        <h4>Similarities</h4>
+        <ul>
+          <li>Both use a horizontal top-navigation bar layout.</li>
+          <li>Both feature a shopping icon on the far right.</li>
+          <li>Both utilize a clean, light-colored background (white or off-white) to make the text pop.</li>
+          <li>Both use concise, single-word labels.</li>
+      </div>
+
+      <div class="text-box">
+        <h4>Differences</h4>
+        <ul>
+          <li> A detailed shopping cart icon with a green notification badge ("2") in first image but a minimalist shopping bag iconin second image.</li>
+          <li>The first box features Home, Product, Blog, Research, Aboutus pages while the second box features Home, About, Shop, Contact pages.</li>
+          <li>The first box features bolder, tighter text and larger icons but the second box features wider letter spacing and a thinner font weight..</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+ <!-- Footer  -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-contact">
+      <h4>Contact Us</h4> <!-- Contact info -->
+      <p> DurbarMarg,Kathmandu</p>
+      <p> support@ecomart.com</p>
+      <p> 010-520081 9769764532</p>
+    </div>
+     <!-- Footer Quick Links -->
+<div class="footer-links">
+  <h4>Quick Links</h4>
+  <ul>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="product.html">Product</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="aboutus.html">About Us</a></li>
+  </ul>
+</div>
+<!-- Newsletter Subscription -->
+    <div class="footer-newsletter">
+      <h4>Stay Updated</h4>
+      <p>Get eco-tips and exclusive deals.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your Email">
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Ecomart. All rights reserved. | Sustainable Living Starts Here.</p>
+  </div>
+</footer>
+</body>
+</html>
